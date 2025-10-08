@@ -1,0 +1,6 @@
+# Ignore common development directories and files
+node_modules
+.git
+.vscode
+.env
+*.log
